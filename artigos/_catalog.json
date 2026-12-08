@@ -2,6 +2,42 @@
   "_comment": "Catálogo de todos os artigos do Yarivi. Ordem importa: artigos com mesma data_pub aparecem na ordem deste array. Não edite manualmente — atualizado pela skill signal-publicador.",
   "articles": [
     {
+      "slug": "ia-brasileira-modelo-nacional-2026",
+      "manchete": "O Brasil já tem IA própria — e uma delas atende o cidadão pelo WhatsApp",
+      "categoria": "ai",
+      "emoji": "🇧🇷",
+      "grad": "g1",
+      "excerpt": "IA brasileira existe: conheça Maritaca, Amazônia IA e SoberanIA, o que cada uma faz, como testar e quando vale usar no lugar do ChatGPT.",
+      "read_time": "5 min",
+      "data_pub": "2026-12-11",
+      "img": "/img/ia-brasileira-modelo-nacional-2026.webp",
+      "thumb": "/img/thumb/ia-brasileira-modelo-nacional-2026.webp"
+    },
+    {
+      "slug": "celular-da-openai-o-que-se-sabe-2026",
+      "manchete": "O \"celular\" da OpenAI não é celular — e só deve chegar em 2027",
+      "categoria": "fut",
+      "emoji": "📱",
+      "grad": "g6",
+      "excerpt": "Celular da OpenAI: o que se sabe do aparelho de Jony Ive. Sem tela, atraso para 2027, nome indefinido e o que ainda é só boato. Resumo atualizado.",
+      "read_time": "5 min",
+      "data_pub": "2026-12-10",
+      "img": "/img/celular-da-openai-o-que-se-sabe-2026.webp",
+      "thumb": "/img/thumb/celular-da-openai-o-que-se-sabe-2026.webp"
+    },
+    {
+      "slug": "como-saber-se-imagem-foi-feita-por-ia-2026",
+      "manchete": "Aquela foto parece real — quatro checagens mostram se foi a IA que a fez",
+      "categoria": "sec",
+      "emoji": "🖼️",
+      "grad": "g3",
+      "excerpt": "Como saber se uma imagem foi feita por IA: SynthID, Credenciais de Conteúdo, busca reversa e sinais visuais. Passo a passo e o que cada teste não prova.",
+      "read_time": "6 min",
+      "data_pub": "2026-12-09",
+      "img": "/img/como-saber-se-imagem-foi-feita-por-ia-2026.webp",
+      "thumb": "/img/thumb/como-saber-se-imagem-foi-feita-por-ia-2026.webp"
+    },
+    {
       "slug": "como-cancelar-assinaturas-esquecidas-2026",
       "manchete": "46% dos brasileiros pagam mais de R$ 100 por mês em assinaturas. Você sabe quais são as suas?",
       "categoria": "sw",
