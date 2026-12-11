@@ -2,6 +2,42 @@
   "_comment": "Catálogo de todos os artigos do Yarivi. Ordem importa: artigos com mesma data_pub aparecem na ordem deste array. Não edite manualmente — atualizado pela skill signal-publicador.",
   "articles": [
     {
+      "slug": "ia-chinesa-vale-a-pena-deepseek-qwen-kimi-2026",
+      "manchete": "Uma IA chinesa pode custar metade da americana — o preço real é onde seus dados ficam",
+      "categoria": "ai",
+      "emoji": "🇨🇳",
+      "grad": "g1",
+      "excerpt": "IA chinesa vale a pena? Compare DeepSeek, Qwen e Kimi em preço, qualidade e privacidade, e veja quando usar o app ou rodar o modelo no seu computador.",
+      "read_time": "7 min",
+      "data_pub": "2026-12-16",
+      "img": "/img/ia-chinesa-vale-a-pena-deepseek-qwen-kimi-2026.webp",
+      "thumb": "/img/thumb/ia-chinesa-vale-a-pena-deepseek-qwen-kimi-2026.webp"
+    },
+    {
+      "slug": "usar-chatgpt-como-psicologo-e-seguro-2026",
+      "manchete": "Desabafar com o ChatGPT alivia — mas ele foi feito para agradar você, não para tratar você",
+      "categoria": "ai",
+      "emoji": "🧠",
+      "grad": "g1",
+      "excerpt": "Usar o ChatGPT como psicólogo é seguro? Veja o que dizem o CFP e especialistas, os riscos de privacidade e como usar a IA só como apoio.",
+      "read_time": "6 min",
+      "data_pub": "2026-12-15",
+      "img": "/img/usar-chatgpt-como-psicologo-e-seguro-2026.webp",
+      "thumb": "/img/thumb/usar-chatgpt-como-psicologo-e-seguro-2026.webp"
+    },
+    {
+      "slug": "pagamento-por-aproximacao-e-seguro-2026",
+      "manchete": "Três em cada quatro compras no cartão já são por aproximação — e o seu limite sem senha está certo?",
+      "categoria": "sec",
+      "emoji": "🔒",
+      "grad": "g3",
+      "excerpt": "Pagamento por aproximação é seguro? Veja como funciona, o limite sem senha (em geral R$ 200), os riscos reais e 5 passos para se proteger.",
+      "read_time": "6 min",
+      "data_pub": "2026-12-14",
+      "img": "/img/pagamento-por-aproximacao-e-seguro-2026.webp",
+      "thumb": "/img/thumb/pagamento-por-aproximacao-e-seguro-2026.webp"
+    },
+    {
       "slug": "ia-brasileira-modelo-nacional-2026",
       "manchete": "O Brasil já tem IA própria — e uma delas atende o cidadão pelo WhatsApp",
       "categoria": "ai",

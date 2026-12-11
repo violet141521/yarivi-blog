@@ -223,5 +223,6 @@ Para chegar à nota já na primeira rodada, escreva assim:
 | Software    | tag-sw     | sw           | 💾    |
 | Mobile      | tag-mob    | mob          | 📱    |
 | Futuro      | tag-fut    | fut          | 🔮    |
+| Dados & Concursos | tag-dados | dados     | 📊    |
 
 Gradient classes para card-thumb: `g1` roxo, `g2` âmbar, `g3` teal, `g4` verde, `g5` azul, `g6` índigo.

@@ -15,6 +15,7 @@ export const CATEGORIAS = [
   ['fut', 'Futuro e tendências'],
   ['sw', 'Software'],
   ['hw', 'Hardware'],
+  ['dados', 'Dados e estudo para concursos'],
 ];
 const LABEL = Object.fromEntries(CATEGORIAS);
 

@@ -13,6 +13,7 @@
     --blue:         #5B8DFF;
     --violet:       #A259FF;
     --orange:       #FF5E3A;
+    --sky:          #38BDF8;
     --text-1:       #F2F0EB;
     --text-2:       #8A8AA8;
     --text-3:       #52526A;
@@ -34,6 +35,7 @@
     --accent:       #A05800;
     --accent-dim:   rgba(160,88,0,0.10);
     --accent-glow:  rgba(160,88,0,0.20);
+    --sky:          #0284C7;
 }
 
 [data-theme="light"] .nav {
@@ -298,6 +300,7 @@ a.hero-card { display: block; text-decoration: none; color: inherit; }
 .tag-sw   { background: rgba(91,141,255,.12);  color: var(--blue); }
 .tag-mob  { background: rgba(162,89,255,.12);  color: var(--violet); }
 .tag-fut  { background: rgba(255,94,58,.12);   color: var(--orange); }
+.tag-dados { background: rgba(56,189,248,.12);  color: var(--sky); }
 .tag-dest { background: rgba(255,255,255,.07); color: var(--text-2); }
 
 /* ─── ARTICLE COMMON ─── */
@@ -437,7 +440,7 @@ a.hero-card { display: block; text-decoration: none; color: inherit; }
 /* ─── CATEGORIES ─── */
 .cat-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(7, 1fr);
     gap: .875rem;
 }
 .cat-card {
@@ -468,6 +471,8 @@ a.hero-card { display: block; text-decoration: none; color: inherit; }
 .c-mob  .cat-name { color: var(--violet); }
 .c-fut:hover  { border-color: rgba(255,94,58,.4);   background: rgba(255,94,58,.04); }
 .c-fut  .cat-name { color: var(--orange); }
+.c-dados:hover { border-color: rgba(56,189,248,.4); background: rgba(56,189,248,.04); }
+.c-dados .cat-name { color: var(--sky); }
 
 .c-ai.active  { border-color: var(--accent);  background: rgba(245,166,35,.1); }
 .c-hw.active  { border-color: var(--teal);    background: rgba(61,255,208,.08); }
@@ -475,6 +480,7 @@ a.hero-card { display: block; text-decoration: none; color: inherit; }
 .c-sw.active  { border-color: var(--blue);    background: rgba(91,141,255,.08); }
 .c-mob.active { border-color: var(--violet);  background: rgba(162,89,255,.08); }
 .c-fut.active { border-color: var(--orange);  background: rgba(255,94,58,.08); }
+.c-dados.active { border-color: var(--sky);  background: rgba(56,189,248,.08); }
 
 /* ─── NEWSLETTER ─── */
 .nl-wrap {

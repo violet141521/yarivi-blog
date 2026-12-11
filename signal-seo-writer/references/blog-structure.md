@@ -95,6 +95,7 @@ Para o conceito mais importante do artigo. Fundo roxo/âmbar, destaque visual fo
 <span class="tag tag-sw">Software</span>
 <span class="tag tag-mob">Mobile</span>
 <span class="tag tag-fut">Futuro</span>
+<span class="tag tag-dados">Dados &amp; Concursos</span>
 <span class="tag tag-dest">Análise</span>
 ```
 

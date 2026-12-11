@@ -137,9 +137,12 @@
       "excerpt": "Pagamento por aproximação é seguro? Veja como funciona, o limite sem senha (em geral R$ 200), os riscos reais e 5 passos para se proteger.",
       "read_time": "6 min",
       "keyword": "pagamento por aproximação é seguro",
-      "status": "aguardando-revisao",
-      "ordem": 9,
-      "criado_em": "2026-11-24"
+      "status": "publicado",
+      "ordem": 96,
+      "criado_em": "2026-11-24",
+      "aprovado_em": "2026-12-08",
+      "publicado_em": "2026-12-14",
+      "subido_em": "2026-12-11"
     },
     {
       "slug": "como-saber-se-imagem-foi-feita-por-ia-2026",
@@ -166,9 +169,12 @@
       "excerpt": "Usar o ChatGPT como psicólogo é seguro? Veja o que dizem o CFP e especialistas, os riscos de privacidade e como usar a IA só como apoio.",
       "read_time": "6 min",
       "keyword": "ChatGPT como psicólogo",
-      "status": "aguardando-revisao",
-      "ordem": 11,
-      "criado_em": "2026-11-24"
+      "status": "publicado",
+      "ordem": 97,
+      "criado_em": "2026-11-24",
+      "aprovado_em": "2026-12-08",
+      "publicado_em": "2026-12-15",
+      "subido_em": "2026-12-11"
     },
     {
       "slug": "ia-chinesa-vale-a-pena-deepseek-qwen-kimi-2026",
@@ -179,9 +185,12 @@
       "excerpt": "IA chinesa vale a pena? Compare DeepSeek, Qwen e Kimi em preço, qualidade e privacidade, e veja quando usar o app ou rodar o modelo no seu computador.",
       "read_time": "7 min",
       "keyword": "IA chinesa vale a pena",
-      "status": "aguardando-revisao",
-      "ordem": 12,
-      "criado_em": "2026-11-24"
+      "status": "publicado",
+      "ordem": 98,
+      "criado_em": "2026-11-24",
+      "aprovado_em": "2026-12-11",
+      "publicado_em": "2026-12-16",
+      "subido_em": "2026-12-11"
     },
     {
       "slug": "celular-da-openai-o-que-se-sabe-2026",

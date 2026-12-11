@@ -104,6 +104,7 @@ A home atualiza em até 1 minuto após a publicação (cache de 60s).
 - Agendamento diário desligado em 2026-10-17: publicação agora é lote semanal com datas escalonadas + liberação automática pela data
 - Hospedagem decidida: Cloudflare Pages (deploy AINDA NÃO configurado — ver `signal-publicador/references/deploy.md`; pendente: configurar Pages no painel Cloudflare)
 - Perplexity MCP com tokens expirados (skill `pesquisa` usa fallback WebSearch)
+- Categoria nova `dados` (Dados & Concursos, tag `tag-dados`, cor `--sky`) criada em 2026-12-03 para a série de estudo do edital de dados/TI (artigos com seção "Como cai na prova" e questões comentadas). Temas já feitos: atributos/métricas/ETL, governança de dados, arquitetura de Big Data. A ordem de estudo (30 artigos em 7 rodadas, itens 1–19 do edital da Receita Federal) está no doc do projeto `claude/plano-serie-dados-concursos.md` — novos artigos da série seguem essa ordem, e o "próximo artigo da série" no fim de cada um aponta para o seguinte da lista
 - Cor de destaque secundária: `--teal: #34D399` no tema escuro, `#059669` no tema claro (`style.css`)
 - Seção de assinatura por e-mail (newsletter) removida temporariamente: botão "Assinar grátis" do nav, seção da home (`partials/newsletter.html` desativada em `script.js`) e o bloco de CTA no rodapé de todos os artigos publicados e rascunhos
 

@@ -18,6 +18,7 @@ export const CAT = {
   sw:  { label: 'Software',  cls: 'tag-sw'  },
   sec: { label: 'Segurança', cls: 'tag-sec' },
   fut: { label: 'Futuro',    cls: 'tag-fut' },
+  dados: { label: 'Dados',   cls: 'tag-dados' },
 };
 
 const esc = s => String(s ?? '')
